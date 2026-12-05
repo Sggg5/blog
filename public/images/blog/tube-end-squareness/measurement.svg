@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="title">
+<title id="title">管端轴向测量及八点记录示意</title>
+<rect width="960" height="420" rx="18" fill="#f0f5f9"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#163249">
+<text x="48" y="54" font-size="28" font-weight="700">管端轴向测量及八点记录</text>
+<text x="48" y="89" font-size="17">支撑稳定后，再沿同一测点圆比较端面轴向位置</text>
+<rect x="50" y="150" width="515" height="124" rx="4" fill="#b8d3df" stroke="#20516a" stroke-width="3"/>
+<path d="M36 212H604" stroke="#54798c" stroke-dasharray="10 7" stroke-width="2"/>
+<path d="M123 316l36-42 36 42zm308 0 36-42 36 42z" fill="#477186"/>
+<path d="M616 166h-46m0 0 13-8m-13 8 13 8" fill="none" stroke="#c25936" stroke-width="3"/>
+<text x="385" y="132" font-size="17">测头沿轴向接触端面</text>
+<text x="204" y="207" font-size="17">参考管轴</text>
+<text x="215" y="342" font-size="17">两处稳定支撑（示意）</text>
+<circle cx="778" cy="215" r="105" fill="#dae7ee" stroke="#20516a" stroke-width="3"/>
+<circle cx="778" cy="215" r="81" fill="#f9fbfc" stroke="#20516a" stroke-width="2"/>
+<circle cx="778" cy="215" r="93" fill="none" stroke="#6893a8" stroke-dasharray="6 6"/>
+<g fill="#c25936">
+<circle cx="778" cy="122" r="5"/><circle cx="844" cy="149" r="5"/><circle cx="871" cy="215" r="5"/><circle cx="844" cy="281" r="5"/><circle cx="778" cy="308" r="5"/><circle cx="712" cy="281" r="5"/><circle cx="685" cy="215" r="5"/><circle cx="712" cy="149" r="5"/>
+</g>
+<text x="778" y="221" text-anchor="middle" font-size="18">同一测点圆</text>
+<text x="773" y="101" font-size="15">0°</text><text x="889" y="220" font-size="15">90°</text>
+<text x="764" y="349" font-size="15">180°</text><text x="625" y="220" font-size="15">270°</text>
+<text x="48" y="389" font-size="15">示意不按比例；支撑定位、轴向限位和测量基准按实物夹具确认。</text>
+</g></svg>
